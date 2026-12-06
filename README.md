@@ -2,7 +2,7 @@
 
 Website belajar koding untuk anak-anak (usia 7 sampai 12 tahun) bertema petualangan luar angkasa. Dibuat sebagai tugas kuliah Teknik Informatika, Universitas Karimun.
 
-🔗 **Lihat web:** https://farraa24.github.io/kode-galaksi/ (sesuaikan jika nama repository berbeda)
+🔗 **Lihat web:** https://farraa24.github.io/kode-galaksi/ 
 
 ## Fitur
 
