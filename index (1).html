@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kode Galaksi | Belajar Koding Seru untuk Anak</title>
+<meta name="description" content="Kode Galaksi: belajar koding untuk anak lewat game, misi, dan proyek seru bertema luar angkasa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪐</text></svg>">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#">🪐 Kode<b>Galaksi</b></a>
+  <nav aria-label="Menu utama"><a href="#beranda">Beranda</a><a href="#belajar">Belajar</a><a href="#misi">Misi Robot</a><a href="#krew">Teman</a><a href="#lencana">Lencana</a><a href="#ortu">Orang Tua</a></nav>
+  <a class="btn kuning" href="#misi">Mulai Misi 🚀</a>
+</div></header>
+
+<main>
+<div class="wrap hero" id="beranda">
+  <div>
+    <h1>Meluncur <span>Belajar Koding!</span></h1>
+    <p>Jelajahi galaksi game, misi, dan proyek seru yang bikin belajar koding jadi petualangan.</p>
+    <p class="ketik" aria-hidden="true">Yuk belajar <span id="kata"></span><span class="kursor">|</span></p>
+    <div class="btns"><a class="btn kuning" href="#misi">Mulai Misi 🚀</a><a class="btn garis" href="#belajar">▶ Lihat Materi</a></div>
+    <span class="lencana">👧🧒 Cocok untuk usia 7 sampai 12 tahun</span>
+  </div>
+  <div class="kapal" aria-hidden="true">
+    <span class="planet p1"></span><span class="planet p2"></span>
+    <div class="kubah">👧🧑‍🚀👦</div><span class="robot">🤖</span><div class="dasar"></div>
+  </div>
+</div>
+
+<div class="wrap"><div class="fitur rev">
+  <div><i>🎮</i>Main Game</div><div><i>🧩</i>Susun Perintah</div><div><i>🔬</i>Proyek Seru</div><div><i>🚀</i>Tantangan</div><div><i>🏅</i>Kumpulkan Lencana</div>
+</div></div>
+
+<section id="belajar"><div class="wrap">
+  <div class="row rev"><div><span class="tag" style="color:var(--cyan)">JELAJAHI GALAKSI</span><h2>Game Koding</h2><p>Main sambil melatih logika dan pola berpikir!</p><a class="lihat" style="color:var(--cyan)" href="#misi">Coba Misi Robot →</a></div><div class="rel"><div class="geser" id="r1"></div><button class="pnl" style="background:#1d9bf0" data-r="r1" aria-label="Geser kartu">›</button></div></div>
+  <div class="row rev"><div><span class="tag" style="color:var(--pink)">MISI BELAJAR</span><h2>Belajar & Seru</h2><p>Materi pendek 5 menit dengan cerita lucu dari teman-teman galaksi.</p><a class="lihat" style="color:var(--pink)" href="#krew">Kenalan dulu →</a></div><div class="rel"><div class="geser" id="r2"></div><button class="pnl" style="background:var(--pink)" data-r="r2" aria-label="Geser kartu">›</button></div></div>
+  <div class="row rev" style="border:0"><div><span class="tag" style="color:var(--kuning)">PROYEK SERU</span><h2>Bikin Sendiri</h2><p>Praktik langsung membuat karya pertamamu.</p><a class="lihat" style="color:var(--kuning)" href="#misi">Mulai dari dasar →</a></div><div class="rel"><div class="geser" id="r3"></div><button class="pnl" style="background:#e0a800" data-r="r3" aria-label="Geser kartu">›</button></div></div>
+</div></section>
+
+<section id="misi"><div class="wrap"><div class="misi rev">
+  <div><div id="grid" aria-label="Papan permainan"></div></div>
+  <div class="ctrl">
+    <h2>🤖 Misi Robot <small style="font-size:1rem;color:var(--abu)" id="lv"></small></h2>
+    <p style="color:var(--abu)">Susun perintah supaya robot sampai ke bintang ⭐ tanpa menabrak batu 🪨. Ini namanya <b>algoritma</b>!</p>
+    <div class="arah"><button data-d="U" aria-label="Atas">⬆️</button><button data-d="D" aria-label="Bawah">⬇️</button><button data-d="L" aria-label="Kiri">⬅️</button><button data-d="R" aria-label="Kanan">➡️</button></div>
+    <div id="antrian" aria-live="polite"></div>
+    <div class="aksi"><button class="btn kuning" id="jalan" type="button">▶ Jalankan</button><button class="btn garis" id="hapus" type="button">🗑 Hapus</button><button class="btn garis" id="lanjut" type="button" hidden>Level berikutnya ➜</button></div>
+    <p id="pesan" aria-live="polite"></p>
+  </div>
+</div></div></section>
+
+<section id="krew"><div class="wrap dua">
+  <div class="panel rev"><h2>Teman Luar Angkasa</h2><div class="krew">
+    <div><i>👩‍🚀</i><b>Nova</b><small>Si Penjelajah<br>Urutan perintah</small></div>
+    <div><i>🤖</i><b>Ziggy</b><small>Si Robot<br>Algoritma</small></div>
+    <div><i>👩‍🔬</i><b>Luna</b><small>Si Detektif<br>Mencari bug</small></div>
+    <div><i>👽</i><b>Orbit</b><small>Si Alien<br>Pola</small></div>
+    <div><i>🧑‍✈️</i><b>Comet</b><small>Si Pilot<br>Perulangan</small></div>
+  </div></div>
+  <div class="panel tantang rev"><div class="roket">🚀</div><h2>Tantangan Mingguan!</h2><p>Kumpulkan 5 lencana minggu ini lewat materi, game, proyek, atau Misi Robot!</p><div id="bintang" aria-live="polite">☆☆☆☆☆</div><a class="btn kuning" href="#misi">Ayo Coba! 🏆</a></div>
+</div></section>
+
+<section id="lencana"><div class="wrap"><div class="panel rev"><h2>Koleksi Lencana 🏅</h2><p id="infoLenc" style="color:var(--abu)"></p><div id="rakLenc"></div></div></div></section>
+
+<section id="ortu"><div class="wrap ortu">
+  <div class="panel rev"><span class="tag" style="color:var(--kuning)">RUANG ORANG TUA</span><h2>Belajar yang Aman & Terarah</h2>
+    <ul><li>Tanpa iklan dan tanpa perlu daftar akun</li><li>Belajar bertahap dari konsep dasar</li><li>Cukup buka di browser, tanpa instal</li><li>Waktu layar yang melatih cara berpikir</li></ul></div>
+  <div class="panel rev"><h2>💬 Tips Orang Tua</h2><p style="color:var(--abu)">Temani anak bermain, lalu tanya: “Kenapa kamu memilih urutan itu?” Dari situ anak belajar menjelaskan cara berpikirnya sendiri.</p></div>
+</div></section>
+
+<section><div class="wrap"><div class="cta rev"><h2>Siap meluncur? 🚀</h2><p style="color:var(--abu);margin-bottom:16px">Mulai petualangan koding pertamamu lewat Misi Robot.</p><a class="btn kuning" href="#misi">Mulai Sekarang</a></div></div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b>🪐 KodeGalaksi</b>Belajar koding seru untuk anak.</div>
+  <div><b>Belajar</b>Algoritma<br>Perulangan<br>Debugging</div>
+  <div><b>Dibuat oleh</b>Farra Wahiddah<br>Teknik Informatika, Universitas Karimun</div>
+</div></footer>
+<div id="modal" role="dialog" aria-modal="true" aria-label="Jendela belajar" hidden><div class="mbox"><button id="tutup" type="button" aria-label="Tutup">✕</button><div id="mbody"></div></div></div>
+<div id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
